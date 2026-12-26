@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#09090d">
+<title>IMAGES AI</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="brand-mark">✦</span><span>IMAGES <b>AI</b></span></div>
+  <span class="private">● PRIVADO</span>
+</header>
+<main>
+  <section class="hero">
+    <div class="eyebrow">TU ESTUDIO CREATIVO</div>
+    <h1>Imagina.<br><span>Crea.</span></h1>
+    <p>Convierte tus ideas en imágenes extraordinarias.</p>
+  </section>
+
+  <section class="creator">
+    <label for="prompt">Describe la imagen que quieres crear</label>
+    <textarea id="prompt" rows="4" placeholder="Ej.: Un automóvil deportivo negro en una ciudad futurista bajo la lluvia, fotografía cinematográfica..."></textarea>
+    <div class="controls">
+      <label class="select-wrap">Formato
+        <select id="ratio">
+          <option value="1:1">Cuadrado · 1:1</option>
+          <option value="4:5">Retrato · 4:5</option>
+          <option value="9:16">Historia · 9:16</option>
+          <option value="16:9">Paisaje · 16:9</option>
+        </select>
+      </label>
+      <label class="select-wrap">Estilo
+        <select id="style">
+          <option>Fotográfico realista</option>
+          <option>Cinematográfico</option>
+          <option>Arte digital</option>
+          <option>Fantástico</option>
+        </select>
+      </label>
+    </div>
+    <button id="generate">✦ &nbsp; Generar imagen</button>
+    <p class="notice" id="status">La conexión con el motor de generación se añadirá en el siguiente paso.</p>
+  </section>
+
+  <section class="gallery">
+    <div class="section-head"><h2>Tu galería</h2><span id="count">0 imágenes</span></div>
+    <div id="empty" class="empty">
+      <div class="empty-icon">▧</div>
+      <b>Tus creaciones aparecerán aquí</b>
+      <span>Cuando conectemos el generador podrás guardarlas en esta galería.</span>
+    </div>
+    <div id="galleryGrid" class="gallery-grid"></div>
+  </section>
+</main>
+<footer>IMAGES AI <span>CREA A TU MANERA</span></footer>
+<script src="app.js"></script>
+</body>
+</html>
